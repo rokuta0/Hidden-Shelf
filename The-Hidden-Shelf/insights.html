@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Literary Insights — The Hidden Shelf</title>
+  <meta name="description" content="Analytics dashboard showing real-time statistics, genre breakdown, rating distribution, and hidden gems metrics.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="hidden-gems.html">Hidden Gems</a>
+      <a href="insights.html" class="active">Insights</a>
+      <a href="review.html">Write a Review</a>
+      <a href="my-reviews.html">My Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Page Title Header -->
+    <section class="page-heading">
+      <p class="section-label">PLATFORM ANALYTICS</p>
+      <h1>Literary <em>Insights.</em></h1>
+      <p>Real-time aggregated statistics calculated across our catalog and reader review data.</p>
+    </section>
+
+    <!-- Key Metrics Stats Cards Grid -->
+    <div style="padding: 0 8% 40px;">
+      <div class="admin-stats-grid" id="insightsStatsGrid">
+        <!-- Dynamically computed and rendered via JS -->
+      </div>
+    </div>
+
+    <!-- Tables Grid -->
+    <div style="padding: 0 8% 80px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px;">
+      <!-- Genre Distribution Breakdown -->
+      <div>
+        <h3 style="font-family:'Playfair Display',serif; font-size: 24px; margin-bottom: 16px; font-weight: 400;">Genre Breakdown</h3>
+        <div class="admin-table-wrap" id="genreChartContainer">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+
+      <!-- Rating Distribution Breakdown -->
+      <div>
+        <h3 style="font-family:'Playfair Display',serif; font-size: 24px; margin-bottom: 16px; font-weight: 400;">Rating Distribution</h3>
+        <div class="admin-table-wrap" id="ratingChartContainer">
+          <!-- Rendered via JS -->
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>THE HIDDEN SHELF</p>
+    <span>A small archive of books worth finding.</span>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

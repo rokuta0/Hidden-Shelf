@@ -1,0 +1,1084 @@
+/* =========================================
+   THE HIDDEN SHELF - EDITORIAL STYLING SYSTEM
+   PHASE 1 & PHASE 2
+========================================= */
+
+/* =========================================
+   BASIC RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f0e8;
+    color: #292824;
+    font-family: "DM Sans", sans-serif;
+    line-height: 1.5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    border-bottom: 1px solid #d8d1c5;
+    background: #f4f0e8;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    color: #292824;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.navbar nav a {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    position: relative;
+    color: #292824;
+}
+
+.navbar nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 1px;
+    background: #292824;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover::after,
+.navbar nav a.active::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   HERO (Matching Screenshot)
+========================================= */
+
+.hero {
+    min-height: 620px;
+    padding: 90px 8% 80px;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.eyebrow,
+.section-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #82786b;
+    margin-bottom: 25px;
+    display: block;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: clamp(55px, 7vw, 95px);
+    line-height: 0.95;
+    letter-spacing: -2px;
+    margin-bottom: 35px;
+    color: #292824;
+}
+
+.hero h1 em {
+    font-family: "Playfair Display", serif;
+    font-style: italic;
+    color: #96705a;
+    font-weight: 400;
+    display: block;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #706a61;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.button {
+    display: inline-block;
+    padding: 15px 25px;
+    border: 1px solid #292824;
+    background: transparent;
+    color: #292824;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.button:hover {
+    background: #292824;
+    color: #f4f0e8;
+}
+
+.button-secondary {
+    display: inline-block;
+    padding: 15px 25px;
+    border: 1px solid #aaa49a;
+    background: transparent;
+    color: #706a61;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: all 0.3s ease;
+}
+
+.button-secondary:hover {
+    border-color: #292824;
+    color: #292824;
+}
+
+.btn-danger {
+    padding: 6px 12px;
+    background: #a34d3d;
+    color: #ffffff;
+    border: none;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: 0.2s;
+}
+
+.btn-danger:hover {
+    background: #7e382b;
+}
+
+.btn-edit {
+    padding: 6px 12px;
+    background: #30332f;
+    color: #ffffff;
+    border: none;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border-radius: 2px;
+    transition: 0.2s;
+}
+
+.btn-edit:hover {
+    background: #8b5e46;
+}
+
+
+/* =========================================
+   HERO BOOK (Matching Screenshot Cover Card)
+========================================= */
+
+.hero-book {
+    height: 480px;
+    max-width: 330px;
+    margin-left: auto;
+    width: 100%;
+    padding: 35px 30px;
+    background: #737c67;
+    color: #f4eee4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 22px 22px 0 #d5cdbf;
+    transform: rotate(2deg);
+    transition: 0.4s ease;
+}
+
+.hero-book:hover {
+    transform: rotate(0deg) translateY(-8px);
+}
+
+.hero-book span {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #f4eee4;
+    opacity: 0.9;
+}
+
+.hero-book h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 52px;
+    font-weight: 400;
+    line-height: 0.95;
+    font-style: italic;
+    letter-spacing: -1px;
+    color: #f4eee4;
+}
+
+.hero-book small {
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-family: "DM Sans", sans-serif;
+    opacity: 0.85;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+.intro {
+    padding: 130px 8%;
+    border-top: 1px solid #d8d1c5;
+    max-width: 1000px;
+}
+
+.intro h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -2px;
+    max-width: 800px;
+    margin-bottom: 30px;
+}
+
+.intro > p:last-child {
+    max-width: 550px;
+    color: #706a61;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    margin-top: auto;
+    border-top: 1px solid #d8d1c5;
+    padding: 35px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f4f0e8;
+}
+
+footer p {
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+}
+
+footer span {
+    color: #82786b;
+    font-size: 11px;
+}
+
+.footer-bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+/* =========================================
+   BOOKS PAGE & GRID
+========================================= */
+
+.page-heading {
+    padding: 90px 8% 50px;
+}
+
+.page-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: clamp(55px, 7vw, 90px);
+    line-height: 0.95;
+    letter-spacing: -3px;
+    max-width: 700px;
+}
+
+.page-heading h1 em {
+    color: #8b5e46;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.page-heading > p:last-child {
+    margin-top: 25px;
+    max-width: 500px;
+    color: #777268;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+/* =========================================
+   BOOK CARDS
+========================================= */
+
+.books-container,
+.books-grid {
+    padding: 0 8% 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.book-card {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-card-cover-wrap,
+.book-cover {
+    height: 420px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    background-color: #30332f;
+    box-shadow: 12px 12px 0 #d5cdbf;
+}
+
+.book-card-cover-wrap img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    transition: transform 0.4s ease;
+}
+
+.book-card:hover .book-card-cover-wrap img {
+    transform: scale(1.04);
+}
+
+.book-cover-text-fallback {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: #30332f;
+    color: #f4eee4;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 25px;
+    font-family: "Playfair Display", serif;
+}
+
+.book-cover-text-fallback h3,
+.book-cover-text-fallback h2 {
+    font-size: 38px;
+    line-height: 0.95;
+    font-weight: 400;
+}
+
+.book-cover-text-fallback p {
+    font-family: "DM Sans", sans-serif;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+}
+
+.book-card:hover .book-cover,
+.book-card:hover .book-card-cover-wrap {
+    transform: translateY(-8px);
+    box-shadow: 18px 18px 0 #c7beaf;
+}
+
+.book-cover small {
+    font-size: 9px;
+    letter-spacing: 2px;
+    position: relative;
+    z-index: 1;
+}
+
+.book-cover h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    line-height: 0.95;
+    font-weight: 400;
+    position: relative;
+    z-index: 1;
+}
+
+.book-cover span {
+    font-size: 11px;
+    position: relative;
+    z-index: 1;
+}
+
+.brown {
+    background: #96705a;
+    color: #f4eee4;
+}
+
+.green {
+    background: #737c67;
+    color: #f4eee4;
+}
+
+.dark {
+    background: #30332f;
+    color: #f4eee4;
+}
+
+.book-details, .book-card-info {
+    padding-top: 18px;
+}
+
+.book-details h3, .book-card-info h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 4px;
+}
+
+.book-details > p, .book-card-info p {
+    color: #777268;
+    font-size: 13px;
+}
+
+.book-meta, .book-card-meta {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+}
+
+.badge-genre {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #8b5e46;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.description {
+    font-size: 13px !important;
+    line-height: 1.6;
+}
+
+.genre-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 8% 40px;
+}
+
+.genre-filter a,
+.genre-filter button {
+    padding: 8px 16px;
+    border: 1px solid #aaa49a;
+    background: transparent;
+    font-family: inherit;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #292824;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.genre-filter a:hover,
+.genre-filter a.active,
+.genre-filter button:hover,
+.genre-filter button.active {
+    background: #292824;
+    color: #f4f0e8;
+    border-color: #292824;
+}
+
+.badge-gem {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    background: #8b5e46;
+    color: #f4eee4;
+    padding: 3px 8px;
+    display: inline-block;
+    margin-bottom: 6px;
+    font-weight: 500;
+}
+
+.filter-sort-bar {
+    margin: 0 8% 40px;
+    padding: 15px 0;
+    border-top: 1px solid #d8d1c5;
+    border-bottom: 1px solid #d8d1c5;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-drawer {
+    margin: 0 8% 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 25px;
+    border: 1px solid #d8d1c5;
+    background: #f4f0e8;
+}
+
+.filter-drawer.hidden {
+    display: none;
+}
+
+.center-button {
+    text-align: center;
+    padding-bottom: 120px;
+}
+
+
+/* =========================================
+   BOOK DETAILS PAGE
+========================================= */
+
+.book-page {
+    padding: 90px 8% 100px;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.book-page-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background: #30332f;
+    color: #f4eee4;
+    box-shadow: 20px 20px 0 #d5cdbf;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    line-height: 1.1;
+    overflow: hidden;
+}
+
+.book-page-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.book-page h1 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: clamp(40px, 5vw, 65px);
+    line-height: 0.95;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+
+.book-page .byline {
+    color: #706a61;
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.book-page .meta-row {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+    margin-bottom: 30px;
+}
+
+.book-page .summary {
+    max-width: 600px;
+    line-height: 1.8;
+    color: #292824;
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.book-page .actions {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.reviews-section, .suggest-section {
+    padding: 70px 8% 80px;
+    border-top: 1px solid #d8d1c5;
+}
+
+.reviews-section {
+    max-width: 950px;
+}
+
+.reviews-section h2, .suggest-section h2 {
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+.review-card {
+    padding: 24px 0;
+    border-bottom: 1px solid #d8d1c5;
+}
+
+.review-card .stars {
+    color: #8b5e46;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+.review-card p {
+    line-height: 1.7;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.review-card .who {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+}
+
+.reviews-note {
+    color: #82786b;
+    font-size: 14px;
+}
+
+/* =========================================
+   FORM SECTION & INPUTS
+========================================= */
+
+.form-section {
+    padding: 110px 8% 130px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+}
+
+.form-heading h1 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(55px, 6vw, 85px);
+    font-weight: 400;
+    line-height: 0.95;
+    letter-spacing: -3px;
+}
+
+.form-heading h1 em {
+    color: #8b5e46;
+    font-weight: 400;
+}
+
+.form-heading > p:last-child {
+    margin-top: 30px;
+    max-width: 400px;
+    color: #777268;
+}
+
+#reviewForm, #addBookForm, #signupForm, #loginForm {
+    max-width: 550px;
+}
+
+.form-group {
+    margin-bottom: 30px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #aaa49a;
+    outline: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    color: #292824;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-bottom: 1px solid #8b5e46;
+}
+
+
+/* =========================================
+   ADMIN DASHBOARD STYLING
+========================================= */
+
+.admin-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin: 0 8% 40px;
+    align-items: stretch;
+}
+
+.admin-stat-card {
+    background: #ffffff;
+    border: 1px solid #d8d1c5;
+    padding: 28px 24px;
+    box-shadow: 6px 6px 0 #d5cdbf;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 110px;
+    box-sizing: border-box;
+}
+
+.admin-stat-card label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #82786b;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.admin-stat-card .val {
+    font-family: "Playfair Display", serif;
+    font-size: 38px;
+    color: #292824;
+    line-height: 1;
+    margin-top: auto;
+}
+
+.admin-tabs {
+    display: flex;
+    gap: 15px;
+    border-bottom: 1px solid #d8d1c5;
+    margin: 0 8% 30px;
+}
+
+#adminTabContent {
+    padding: 0 8%;
+}
+
+.admin-tab-btn {
+    padding: 12px 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #706a61;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admin-tab-btn.active {
+    border-bottom-color: #8b5e46;
+    color: #292824;
+    font-weight: 600;
+}
+
+.admin-table-wrap {
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #d8d1c5;
+    box-shadow: 8px 8px 0 #d5cdbf;
+    margin-bottom: 60px;
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    text-align: left;
+}
+
+.admin-table th {
+    background: #f4f0e8;
+    padding: 14px 18px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+    border-bottom: 1px solid #d8d1c5;
+}
+
+.admin-table td {
+    padding: 16px 18px;
+    border-bottom: 1px solid #e8e1d5;
+    color: #292824;
+    vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+    border-bottom: none;
+}
+
+.badge-admin {
+    background: #8b5e46;
+    color: #ffffff;
+    font-size: 9px;
+    padding: 3px 6px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 2px;
+    margin-left: 6px;
+}
+
+/* Modal dialog */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(41, 40, 36, 0.6);
+    backdrop-filter: blur(4px);
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-overlay.hidden {
+    display: none;
+}
+
+.modal-content {
+    background: #f4f0e8;
+    border: 1px solid #292824;
+    box-shadow: 20px 20px 0 #30332f;
+    max-width: 600px;
+    width: 100%;
+    padding: 40px;
+    position: relative;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+/* =========================================
+   VALIDATION & BUTTONS
+========================================= */
+
+.error {
+    display: block;
+    margin-top: 7px;
+    color: #a34d3d;
+    font-size: 11px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    font-size: 12px;
+}
+
+.checkbox-group input {
+    accent-color: #8b5e46;
+}
+
+.submit-button {
+    padding: 15px 25px;
+    border: none;
+    background: #292824;
+    color: #f3f0e8;
+    cursor: pointer;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: #8b5e46;
+}
+
+.success-message {
+    margin-top: 25px;
+    color: #657451;
+    font-size: 13px;
+}
+
+.optional-title {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin: 10px 0 25px;
+    padding-top: 25px;
+    border-top: 1px solid #d8d1c5;
+}
+
+.star-rating-picker {
+    display: flex;
+    gap: 8px;
+    font-size: 24px;
+    color: #d8d1c5;
+    cursor: pointer;
+    margin-top: 6px;
+}
+
+.star-rating-picker .star.active {
+    color: #8b5e46;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+    .books-container,
+    .books-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admin-stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+    }
+
+    .hero-book {
+        height: 400px;
+        margin-left: 0;
+    }
+
+    .form-section {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .book-page {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 550px) {
+    .navbar nav {
+        gap: 15px;
+    }
+
+    .hero {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .books-container,
+    .books-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-stats-grid {
+        grid-template-columns: 1fr;
+        margin: 0 6% 40px;
+    }
+
+    .form-section {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+
+/* =========================================
+   AUTH (sign up / log in / nav user)
+========================================= */
+
+.nav-user {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #82786b;
+}

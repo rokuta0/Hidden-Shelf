@@ -1,0 +1,363 @@
+[
+  {
+    "id": "book-1",
+    "title": "Before the Coffee Gets Cold",
+    "author": "Toshikazu Kawaguchi",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2015,
+    "description": "In a small back alley in Tokyo, there is a cafe which has been serving carefully brewed coffee for more than a hundred years. But this coffee shop offers its customers a unique experience: the chance to travel back in time.",
+    "rating": 4.7,
+    "reviewCount": 14,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781335430991-L.jpg",
+    "reviews": [
+      { "name": "Evelyn V.", "rating": 5, "date": "2026-05-12", "text": "A bittersweet masterwork. The quiet intimacy of the cafe made me reflect deeply on moments I wish I could revisit.", "recommend": true },
+      { "name": "Marcus Chen", "rating": 4, "date": "2026-06-01", "text": "Gentle and evocative. The rules of time travel here are subtle yet emotionally weighty.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-2",
+    "title": "Tales from the Cafe",
+    "author": "Toshikazu Kawaguchi",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2017,
+    "description": "The poignant sequel to Before the Coffee Gets Cold. Four new visitors enter Cafe Funiculi Funicula hoping to make use of its time-traveling coffee to confront unresolved grief and unspoken affection.",
+    "rating": 4.6,
+    "reviewCount": 9,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781335431004-L.jpg",
+    "reviews": [
+      { "name": "Hannah Abbott", "rating": 5, "date": "2026-04-10", "text": "Equally touching as the first book. Kawaguchi has a rare gift for quiet emotional resonance.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-3",
+    "title": "Before Your Memory Fades",
+    "author": "Toshikazu Kawaguchi",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2021,
+    "description": "Set in a quaint cafe on the hillside of Hakodate in northern Japan, four new customers hope to travel back in time to meet loved ones, facing the eternal question of what they would say if they had one last chance.",
+    "rating": 4.8,
+    "reviewCount": 7,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781335446077-L.jpg",
+    "reviews": [
+      { "name": "Kenji Sato", "rating": 5, "date": "2026-02-18", "text": "Moving and deeply reflective. The Hakodate setting brings a fresh atmosphere to the series.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-4",
+    "title": "Before We Say Goodbye",
+    "author": "Toshikazu Kawaguchi",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2023,
+    "description": "The fourth installment in the beloved series returns to the familiar Tokyo cafe where patrons sip carefully prepared coffee to revisit critical junctures in their past relationships.",
+    "rating": 4.6,
+    "reviewCount": 6,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781335454645-L.jpg",
+    "reviews": [
+      { "name": "Maya Lin", "rating": 4, "date": "2026-03-05", "text": "A comforting read about closure, forgiveness, and moving forward.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-5",
+    "title": "The Stranger",
+    "author": "Albert Camus",
+    "genre": "Philosophical Fiction",
+    "country": "France",
+    "publicationYear": 1942,
+    "description": "Meursault, an indifferent French Algerian, attends his mother's funeral and later shoots an Arab man on a sun-drenched beach. Camus explores absurdism, alienation, and the human condition in stark prose.",
+    "rating": 4.9,
+    "reviewCount": 28,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780679720201-L.jpg",
+    "reviews": [
+      { "name": "Julian T.", "rating": 5, "date": "2026-01-15", "text": "Unflinching, seminal work on absurdism. The final chapter in Meursault's cell is unforgettable.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-6",
+    "title": "The Myth of Sisyphus",
+    "author": "Albert Camus",
+    "genre": "Philosophical Fiction",
+    "country": "France",
+    "publicationYear": 1942,
+    "description": "Camus addresses the fundamental philosophical question: Is life worth living? Through the myth of Sisyphus condemned to push a boulder up a hill forever, Camus formulates his philosophy of the Absurd.",
+    "rating": 4.8,
+    "reviewCount": 18,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780679733737-L.jpg",
+    "reviews": [
+      { "name": "Soren K.", "rating": 5, "date": "2026-03-22", "text": "'One must imagine Sisyphus happy.' A life-changing philosophical text.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-7",
+    "title": "The Plague",
+    "author": "Albert Camus",
+    "genre": "Philosophical Fiction",
+    "country": "France",
+    "publicationYear": 1947,
+    "description": "When an epidemic of bubonic plague strikes the Algerian city of Oran, Dr. Bernard Rieux leads a desperate effort to fight the contagion. An allegory of resistance against tyranny, suffering, and existential dread.",
+    "rating": 4.7,
+    "reviewCount": 21,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780679720218-L.jpg",
+    "reviews": [
+      { "name": "Clara Oswald", "rating": 5, "date": "2026-04-02", "text": "Profound exploration of human solidarity during catastrophic crises.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-8",
+    "title": "The Fall",
+    "author": "Albert Camus",
+    "genre": "Philosophical Fiction",
+    "country": "France",
+    "publicationYear": 1956,
+    "description": "Jean-Baptiste Clamence, a former Parisian defense lawyer now serving as a 'judge-penitent' in an Amsterdam bar, delivers a hypnotic monologic confession about human hypocrisy and moral guilt.",
+    "rating": 4.6,
+    "reviewCount": 11,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780679720225-L.jpg",
+    "reviews": [
+      { "name": "Victor Hugo B.", "rating": 4, "date": "2026-02-14", "text": "Camus's darkest and most introspective novel. Brilliant stream of conscience monologue.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-9",
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Russian Literature",
+    "country": "Russia",
+    "publicationYear": 1866,
+    "description": "Raskolnikov, an impoverished former student in St. Petersburg, formulates a theory of extraordinary men and murders a unscrupulous pawnbroker, only to be consumed by psychological torment and guilt.",
+    "rating": 4.9,
+    "reviewCount": 35,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780143107637-L.jpg",
+    "reviews": [
+      { "name": "Dmitri K.", "rating": 5, "date": "2026-01-08", "text": "The psychological depth of Raskolnikov's feverish guilt is unmatched in world literature.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-10",
+    "title": "Notes from Underground",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Russian Literature",
+    "country": "Russia",
+    "publicationYear": 1864,
+    "description": "The bitter, alienated Underground Man rants from his isolation in St. Petersburg, attacking utopian rationalism, free will, and human irrationality in one of literature's first existential masterpieces.",
+    "rating": 4.8,
+    "reviewCount": 19,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780140449181-L.jpg",
+    "reviews": [
+      { "name": "Elena R.", "rating": 5, "date": "2026-05-04", "text": "'I am a sick man... I am a spiteful man.' The birth of modern existential fiction.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-11",
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Russian Literature",
+    "country": "Russia",
+    "publicationYear": 1880,
+    "description": "A passionate philosophical murder mystery centered around the patricide of Fyodor Karamazov and his three sons: intellectual Ivan, sensualist Dmitri, and spiritual Alyosha.",
+    "rating": 4.95,
+    "reviewCount": 40,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780375761003-L.jpg",
+    "reviews": [
+      { "name": "Father Zosima S.", "rating": 5, "date": "2026-03-30", "text": "The Grand Inquisitor chapter alone makes this the pinnacle of 19th-century fiction.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-12",
+    "title": "The Idiot",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Russian Literature",
+    "country": "Russia",
+    "publicationYear": 1869,
+    "description": "Prince Myshkin, a saintly, innocent young man whose goodness and honesty are mistaken for idiocy, enters corrupt St. Petersburg high society with tragic consequences.",
+    "rating": 4.7,
+    "reviewCount": 16,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780375702242-L.jpg",
+    "reviews": [
+      { "name": "Anastasia P.", "rating": 5, "date": "2026-04-19", "text": "Heartbreaking portrait of pure goodness undone by worldly malice.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-13",
+    "title": "White Nights",
+    "author": "Fyodor Dostoevsky",
+    "genre": "Russian Literature",
+    "country": "Russia",
+    "publicationYear": 1848,
+    "description": "A sentimental story set during the luminous white nights of St. Petersburg, where a lonely dreamer meets a young woman crying on a bridge and experiences four nights of unrequited romantic longing.",
+    "rating": 4.8,
+    "reviewCount": 24,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780241347713-L.jpg",
+    "reviews": [
+      { "name": "Nastenka G.", "rating": 5, "date": "2026-05-20", "text": "A tender, melancholic jewel of a short novel.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-14",
+    "title": "Convenience Store Woman",
+    "author": "Sayaka Murata",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2016,
+    "description": "Thirty-six-year-old Keiko Furukura has worked at the same Smile Mart convenience store for eighteen years. In a society demanding conformity, the rigid routines of the convenience store give her purpose.",
+    "rating": 4.7,
+    "reviewCount": 22,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780802128256-L.jpg",
+    "reviews": [
+      { "name": "Aoi Tanaka", "rating": 5, "date": "2026-03-12", "text": "Quirky, hilarious, yet deeply sympathetic examination of social expectations.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-15",
+    "title": "No Longer Human",
+    "author": "Osamu Dazai",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 1948,
+    "description": "The tragic notebooks of Yozo Oba, a man who feels utterly disconnected from humanity and hides behind a facade of clowning as his life spirals into addiction and alienation.",
+    "rating": 4.85,
+    "reviewCount": 31,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780811204897-L.jpg",
+    "reviews": [
+      { "name": "Rin Takahashi", "rating": 5, "date": "2026-02-09", "text": "Haunting, vulnerable, and raw. A landmark piece of Japanese literature.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-16",
+    "title": "Kafka on the Shore",
+    "author": "Haruki Murakami",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2002,
+    "description": "Fifteen-year-old runaway Kafka Tamura escapes an oedipal curse while elderly Nakata, who can converse with cats, embarks on a surreal journey across Japan.",
+    "rating": 4.8,
+    "reviewCount": 38,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781400079278-L.jpg",
+    "reviews": [
+      { "name": "Haruto M.", "rating": 5, "date": "2026-04-14", "text": "Magical realism at its finest. Entrancing music, talking cats, and fate.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-17",
+    "title": "The Devotion of Suspect X",
+    "author": "Keigo Higashino",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2005,
+    "description": "When Yasuko inadvertently kills her abusive ex-husband, her neighbor Ishigami—a brilliant math genius—devises an airtight alibi, igniting a battle of wits with Detective Physics Professor Yukawa.",
+    "rating": 4.9,
+    "reviewCount": 27,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780312375065-L.jpg",
+    "reviews": [
+      { "name": "Kaito Suzuki", "rating": 5, "date": "2026-01-29", "text": "One of the smartest mystery thrillers ever written. The twist is emotionally devastating.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-18",
+    "title": "The Memory Police",
+    "author": "Yoko Ogawa",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 1994,
+    "description": "On an unnamed island, objects are disappearing: first hats, then ribbons, birds, roses. Most inhabitants forget their existence entirely, while the sinister Memory Police ensure what is forgotten remains gone.",
+    "rating": 4.75,
+    "reviewCount": 15,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781101911815-L.jpg",
+    "reviews": [
+      { "name": "Clara Oswald", "rating": 5, "date": "2026-03-20", "text": "Orwellian yet deeply poetic. An unforgettable allegory about preserving art and truth.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-19",
+    "title": "Breasts and Eggs",
+    "author": "Mieko Kawakami",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2019,
+    "description": "An intimate exploration of womanhood, body autonomy, reproductive choices, and ethics in modern Japan through the eyes of aspiring writer Natsuko and her family.",
+    "rating": 4.6,
+    "reviewCount": 12,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781609455873-L.jpg",
+    "reviews": [
+      { "name": "Yuki M.", "rating": 5, "date": "2026-04-28", "text": "Kawakami writes with stunning clarity and honesty about women's inner lives.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-20",
+    "title": "The Sailor Who Fell from Grace with the Sea",
+    "author": "Yukio Mishima",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 1963,
+    "description": "A band of thirteen-year-old boys rejects adult morality. When merchant sailor Ryuji falls in love with the mother of one of the boys and abandons the sea, the gang plans a chilling intervention.",
+    "rating": 4.7,
+    "reviewCount": 14,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780679750154-L.jpg",
+    "reviews": [
+      { "name": "Kenzo N.", "rating": 5, "date": "2026-02-02", "text": "Mishima's prose is razor-sharp. Shocking, poetic, and uncompromising.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-21",
+    "title": "Sweet Bean Paste",
+    "author": "Durian Sukegawa",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2013,
+    "description": "Sentaro runs a small confectionery shop selling dorayaki. When Tokue, an elderly woman with disfigured hands, applies to make the sweet bean paste, her secret recipe transforms the business and their lives.",
+    "rating": 4.8,
+    "reviewCount": 17,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9781786071958-L.jpg",
+    "reviews": [
+      { "name": "Mei Lin", "rating": 5, "date": "2026-05-11", "text": "Heartwarming and delicate. Teaches us to pay attention to the subtle beauty around us.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-22",
+    "title": "Days at the Morisaki Bookshop",
+    "author": "Satoshi Yagisawa",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2009,
+    "description": "Twenty-five-year-old Takako moves into the room above her uncle's second-hand bookshop in Tokyo's famous Jinbocho book district after a heartbreak, discovering healing among old pages and eccentric regulars.",
+    "rating": 4.6,
+    "reviewCount": 16,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780063278677-L.jpg",
+    "reviews": [
+      { "name": "Sora K.", "rating": 4, "date": "2026-03-17", "text": "A warm blanket of a book for anyone who loves secondhand bookstores.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-23",
+    "title": "What You Are Looking For Is in the Library",
+    "author": "Michiko Aoyama",
+    "genre": "Japanese Fiction",
+    "country": "Japan",
+    "publicationYear": 2020,
+    "description": "What are you looking for? An enigmatic Tokyo librarian named Sayuri Komachi asks visitors seeking books, recommending an unexpected book along with a felt craft that inspires transformative life changes.",
+    "rating": 4.75,
+    "reviewCount": 13,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780063309609-L.jpg",
+    "reviews": [
+      { "name": "Chitose H.", "rating": 5, "date": "2026-04-25", "text": "Charming stories of everyday people finding new direction in life.", "recommend": true }
+    ]
+  },
+  {
+    "id": "book-24",
+    "title": "Invisible Cities",
+    "author": "Italo Calvino",
+    "genre": "Philosophical Fiction",
+    "country": "Italy",
+    "publicationYear": 1972,
+    "description": "Marco Polo conjures descriptions of fifty-five fantastical cities for the aging Kublai Khan, exploring themes of memory, desire, language, and the human condition.",
+    "rating": 4.9,
+    "reviewCount": 14,
+    "coverUrl": "https://covers.openlibrary.org/b/isbn/9780156453806-L.jpg",
+    "reviews": [
+      { "name": "Julian Thorne", "rating": 5, "date": "2026-04-18", "text": "Pure literary alchemy. Every chapter feels like a meditative miniature painting.", "recommend": true }
+    ]
+  }
+]

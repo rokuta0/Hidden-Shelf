@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Hidden Shelf — Literary Discovery Platform</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet">
+</head>
+
+
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+    <nav>
+      <a href="index.html" class="active">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="hidden-gems.html">Hidden Gems</a>
+      <a href="insights.html">Insights</a>
+      <a href="review.html">Write a Review</a>
+      <a href="my-reviews.html">My Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section Matching Screenshot Exactly -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">A CURATED CORNER OF FICTION</p>
+        <h1>Books for the<br><em>quietly curious.</em></h1>
+        <p class="hero-description">
+          Discover quiet novels, translated fiction, Japanese literature and stories that deserve a place on your shelf.
+        </p>
+        <a href="discover.html" class="button">EXPLORE THE SHELF →</a>
+      </div>
+
+      <div class="hero-book">
+        <span>THE HIDDEN SHELF</span>
+        <h2>stories<br>worth<br>finding</h2>
+        <small>01</small>
+      </div>
+    </section>
+
+    <!-- Catalog Intro -->
+    <section class="intro">
+      <p class="section-label">PHILOSOPHY</p>
+      <h2>"Read not to contradict, but to weigh and consider."</h2>
+      <p>
+        We collect books often overlooked by bestseller lists—translated stories, quiet existentialism, and indie works
+        worth remembering.
+      </p>
+    </section>
+
+    <!-- Books Grid with Genre Filtering -->
+    <section class="page-heading">
+      <p class="section-label">THE CATALOGUE</p>
+      <h1>Niche &amp; <em>translated</em> shelf.</h1>
+      <p>Filter by genre or explore the entire collection. Click on any book to read its story and community reviews.
+      </p>
+    </section>
+
+    <!-- Genre Filter Pills -->
+    <div class="genre-filter" id="homeGenreFilter" role="toolbar" aria-label="Filter books by genre">
+      <!-- Dynamically populated via app.js -->
+    </div>
+
+    <div class="books-container" id="homeBooksGrid">
+      <!-- Dynamically rendered via app.js -->
+    </div>
+
+    <div class="center-button" style="padding-bottom: 70px;">
+      <a href="discover.html" class="button">VIEW ALL CATALOG BOOKS IN DISCOVER →</a>
+    </div>
+
+    <!-- Hidden Gems Section (Requirement 4: rating >= 4.0, reviews <= 5, reviews >= 1) -->
+    <section class="page-heading" id="hiddenGemsSection" style="padding-top: 60px; border-top: 1px solid #d8d1c5;">
+      <p class="section-label">CURATED DISCOVERY</p>
+      <h1>Hidden <em>Gems.</em></h1>
+      <p>Programmatically identi6fied books with an average rating of at least 4.0/5, no more than 5 reviews, and at
+        least 1 valid review.</p>
+    </section>
+
+    <div class="books-container" id="homeHiddenGemsGrid">
+      <!-- Dynamically rendered via app.js -->
+    </div>
+
+    <!-- Aggregated Statistics / Minimalist Analytics Section (Requirement 3) -->
+    <section class="page-heading" id="analyticsSection" style="padding-top: 60px; border-top: 1px solid #d8d1c5;">
+      <p class="section-label">COMMUNITY DATA &amp; METRICS</p>
+      <h1>Shelf <em>Analytics.</em></h1>
+      <p>Aggregated statistics computed directly from actual reader review data across genres.</p>
+    </section>
+
+    <div style="padding: 0 8% 80px;">
+      <!-- Key Aggregated Metrics Cards -->
+      <div class="admin-stats-grid" id="homeAnalyticsStatsGrid">
+        <!-- Dynamically rendered stats cards via app.js -->
+      </div>
+
+      <!-- Genre Breakdown Table -->
+      <div class="admin-table-wrap">
+        <table class="admin-table" id="homeGenreStatsTable">
+          <thead>
+            <tr>
+              <th>Genre</th>
+              <th>Catalog Books</th>
+              <th>Review Count</th>
+              <th>Average Rating</th>
+            </tr>
+          </thead>
+          <tbody id="homeGenreStatsTableBody">
+            <!-- Dynamically rendered rows via app.js -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>THE HIDDEN SHELF</p>
+    <span>A small archive of books worth finding.</span>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

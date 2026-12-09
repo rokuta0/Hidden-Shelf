@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add a Book — The Hidden Shelf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .optional-title {
+            font-family: "Playfair Display", serif; 
+            font-size: 24px;
+            margin: 10px 0 25px; 
+            padding-top: 25px; 
+            border-top: 1px solid var(--border-strong);
+        }
+        .hint { font-size: 11px; color: var(--text-muted); margin-top: 6px; display: block; }
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="review.html">Write a Review</a>
+            <a href="my-reviews.html">My Reviews</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+
+            <div class="form-heading">
+                <p class="section-label">SHARE A FIND</p>
+                <h1>Put your book<br>on the <em>shelf.</em></h1>
+                <p>
+                    Know a book that deserves to be discovered? Add it, tell us
+                    what it's about, and (if you like) leave the first review.
+                </p>
+            </div>
+
+            <!-- The browser gives quick feedback; the API validates and saves to PostgreSQL. -->
+            <form id="addBookForm" novalidate>
+
+                <div class="form-group">
+                    <label for="title">Book Title</label>
+                    <input type="text" id="title" name="title" placeholder="e.g. Snow Country">
+                    <small class="error" id="titleError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author</label>
+                    <input type="text" id="author" name="author" placeholder="e.g. Yasunari Kawabata">
+                    <small class="error" id="authorError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="genre">Genre</label>
+                    <select id="genre" name="genre">
+                        <option value="">Select a genre</option>
+                        <option value="Japanese Fiction">Japanese Fiction</option>
+                        <option value="Cozy Fiction">Cozy Fiction</option>
+                        <option value="Literary Fiction">Literary Fiction</option>
+                        <option value="Translated Fiction">Translated Fiction</option>
+                        <option value="Coming of Age">Coming of Age</option>
+                        <option value="Experimental Fiction">Experimental Fiction</option>
+                        <option value="Philosophical Fiction">Philosophical Fiction</option>
+                        <option value="Russian Literature">Russian Literature</option>
+                        <option value="Science Fiction">Science Fiction</option>
+                        <option value="Short Fiction">Short Fiction</option>
+                        <option value="Indie Literature">Indie Literature</option>
+                    </select>
+                    <small class="error" id="genreError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country (optional)</label>
+                    <input type="text" id="country" name="country" maxlength="120" placeholder="e.g. Japan">
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year Published (optional)</label>
+                    <input type="number" id="year" name="year" placeholder="e.g. 1948">
+                    <small class="error" id="yearError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">What is it about?</label>
+                    <textarea id="description" name="description" rows="5" placeholder="A few sentences, no spoilers..."></textarea>
+                    <small class="error" id="descriptionError"></small>
+                </div>
+
+                <p class="optional-title">Your review (optional)</p>
+
+                <div class="form-group">
+                    <label for="rating">Rating</label>
+                    <select id="rating" name="rating">
+                        <option value="">No review yet</option>
+                        <option value="1">★ 1</option>
+                        <option value="2">★★ 2</option>
+                        <option value="3">★★★ 3</option>
+                        <option value="4">★★★★ 4</option>
+                        <option value="5">★★★★★ 5</option>
+                    </select>
+                    <small class="error" id="ratingError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="review">Your Review</label>
+                    <textarea id="review" name="review" rows="4" placeholder="What stayed with you?"></textarea>
+                    <small class="error" id="reviewError"></small>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="recommend" name="recommend">
+                    <label for="recommend">I would recommend this book</label>
+                </div>
+
+                <p id="authNotice" style="font-size:13px;color:var(--text-muted);margin-bottom:20px;"></p>
+
+                <button type="submit" class="submit-button">Add to the Shelf →</button>
+                <p id="formMessage" class="success-message"></p>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>THE HIDDEN SHELF</p>
+            <span>A small archive of books worth finding.</span>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="add-book.js"></script>
+</body>
+
+</html>

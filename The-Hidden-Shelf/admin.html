@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard — The Hidden Shelf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="review.html">Write a Review</a>
+            <a href="my-reviews.html">My Reviews</a>
+            <a href="add-book.html">Add a Book</a>
+            <a href="admin.html" class="active">Admin Dashboard</a>
+        </nav>
+    </header>
+
+    <main class="container" id="adminMainContent">
+        <!-- Rendered dynamically by admin.js -->
+        <div style="text-align:center; padding: 100px 0; color: #82786b;">
+            Loading Admin Control Panel...
+        </div>
+    </main>
+
+    <!-- Phase 4: Analytics Panel placeholder - populated by admin.js updateStats() -->
+    <div id="adminAnalyticsPanel" style="padding: 0 8% 80px;"></div>
+
+    <footer>
+        <p>THE HIDDEN SHELF</p>
+        <span>A small archive of books worth finding.</span>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="js/app.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>

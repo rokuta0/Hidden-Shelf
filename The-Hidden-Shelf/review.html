@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submit a Review — The Hidden Shelf</title>
+  <meta name="description" content="Share your critical thoughts and rate underrated literary works on The Hidden Shelf.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="hidden-gems.html">Hidden Gems</a>
+      <a href="insights.html">Insights</a>
+      <a href="review.html" class="active">Write a Review</a>
+      <a href="my-reviews.html">My Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <div class="form-heading">
+        <span class="section-label">READER CONTRIBUTIONS</span>
+        <h1>Write a <em>review.</em></h1>
+        <p>Contribute your thoughts to help fellow readers discover quiet masterpieces.</p>
+      </div>
+
+      <!-- Error Alert Box -->
+      <div id="formErrorAlert" style="display:none; color: var(--accent-error); background-color: var(--bg-card); border: 1px solid var(--accent-error); padding: 12px; border-radius: var(--radius-sm); margin-bottom: 20px; font-size: 0.88rem;"></div>
+
+      <form id="reviewSubmissionForm" novalidate>
+        <!-- Book Select -->
+        <div class="form-group">
+          <label for="reviewBookSelect">Select Book *</label>
+          <select id="reviewBookSelect" required>
+            <!-- Populated via JS -->
+          </select>
+        </div>
+
+        <!-- Reviewer Name -->
+        <div class="form-group">
+          <label for="reviewerName">Your Name or Pseudonym *</label>
+          <input type="text" id="reviewerName" placeholder="e.g. Sylvia Plath" required>
+        </div>
+
+        <!-- Rating Picker -->
+        <div class="form-group">
+          <label>Overall Rating *</label>
+          <input type="hidden" id="reviewRatingInput" value="0">
+          <div class="star-rating-picker" id="starRatingPicker" role="radiogroup" aria-label="Rating from 1 to 5 stars">
+            <span class="star" data-val="1" title="1 star - Poor">★</span>
+            <span class="star" data-val="2" title="2 stars - Fair">★</span>
+            <span class="star" data-val="3" title="3 stars - Good">★</span>
+            <span class="star" data-val="4" title="4 stars - Very Good">★</span>
+            <span class="star" data-val="5" title="5 stars - Exceptional">★</span>
+          </div>
+        </div>
+
+        <!-- Review Text -->
+        <div class="form-group">
+          <label for="reviewComment">Your Literary Review * (at least 15 characters)</label>
+          <textarea id="reviewComment" rows="5" placeholder="Share your analysis of the prose, atmosphere, themes, and emotional impact..." required></textarea>
+        </div>
+
+        <!-- Recommendation Toggle -->
+        <div class="checkbox-group">
+          <input type="checkbox" id="recommendToggle" checked>
+          <label for="recommendToggle">I would recommend this book to others</label>
+        </div>
+
+        <!-- Submit Button -->
+        <button type="submit" class="submit-button" style="width: 100%;">
+          Publish Review →
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-bottom">
+      <p>THE HIDDEN SHELF</p>
+      <span>A small archive of books worth finding.</span>
+    </div>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

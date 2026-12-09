@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover — The Hidden Shelf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html" class="active">Discover</a>
+            <a href="hidden-gems.html">Hidden Gems</a>
+            <a href="insights.html">Insights</a>
+            <a href="review.html">Write a Review</a>
+            <a href="my-reviews.html">My Reviews</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-heading">
+            <p class="section-label">THE CATALOGUE</p>
+            <h1>Discover <em>engine.</em></h1>
+            <p>Filter through our archive of Japanese fiction, existential philosophy, and translated literature.</p>
+        </section>
+
+        <!-- Filter & Search Bar -->
+        <div class="filter-sort-bar">
+            <div class="button" id="filterToggleBtn" style="padding: 10px 18px;">
+                <span>⚙️ Filter &amp; Search Books</span>
+            </div>
+            <p id="resultsCountBadge" style="font-size: 11px; text-transform: uppercase; letter-spacing: 1.5px; color: #82786b;">
+                24 Books Cataloged
+            </p>
+        </div>
+
+        <!-- Filter Drawer -->
+        <div class="filter-drawer hidden" id="filterDrawer">
+            <div class="form-group" style="margin-bottom:0;">
+                <label for="searchInput">Search Query</label>
+                <input type="text" id="searchInput" placeholder="Title, author, keyword...">
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+                <label for="genreFilter">Genre</label>
+                <select id="genreFilter">
+                    <option value="">All Genres</option>
+                    <option value="Japanese Fiction">Japanese Fiction</option>
+                    <option value="Philosophical Fiction">Philosophical Fiction</option>
+                    <option value="Russian Literature">Russian Literature</option>
+                    <option value="Translated Fiction">Translated Fiction</option>
+                </select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+                <label for="countryFilter">Country</label>
+                <select id="countryFilter"><option value="">All Countries</option></select>
+            </div>
+            <div class="form-group" style="margin-bottom:0;">
+                <label for="sortSelect">Sort Order</label>
+                <select id="sortSelect">
+                    <option value="rating">Highest Rated</option>
+                    <option value="reviews">Most Reviewed</option>
+                    <option value="newest">Newest Published</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Book Cards Grid -->
+        <div class="books-container" id="catalogGrid">
+            <!-- Dynamically rendered via app.js -->
+        </div>
+    </main>
+
+    <footer>
+        <p>THE HIDDEN SHELF</p>
+        <span>A small archive of books worth finding.</span>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

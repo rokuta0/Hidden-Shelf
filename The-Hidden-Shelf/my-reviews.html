@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Reviews & Books — The Hidden Shelf</title>
+  <meta name="description" content="View your published literary reviews and uploaded books on The Hidden Shelf.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <style>
+    .my-archive-tabs {
+      display: flex;
+      gap: 15px;
+      border-bottom: 1px solid #d8d1c5;
+      margin: 0 8% 35px;
+    }
+    .my-archive-tab-btn {
+      padding: 14px 22px;
+      background: transparent;
+      border: none;
+      border-bottom: 2px solid transparent;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #706a61;
+      cursor: pointer;
+      transition: 0.3s;
+      font-family: inherit;
+    }
+    .my-archive-tab-btn:hover {
+      color: #292824;
+    }
+    .my-archive-tab-btn.active {
+      border-bottom-color: #8b5e46;
+      color: #292824;
+      font-weight: 600;
+    }
+    .guest-banner {
+      background: #ffffff;
+      border: 1px solid #d8d1c5;
+      border-left: 4px solid #8b5e46;
+      padding: 18px 24px;
+      margin: 0 8% 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    .guest-banner p {
+      font-size: 13px;
+      color: #555047;
+      margin: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="hidden-gems.html">Hidden Gems</a>
+      <a href="insights.html">Insights</a>
+      <a href="review.html">Write a Review</a>
+      <a href="my-reviews.html" class="active">My Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <span class="section-label">READER CONTRIBUTIONS</span>
+      <h1>My Reviews &amp; <em>Books.</em></h1>
+      <p>A personal archive of the reviews you've written and the books you've put on the shelf.</p>
+      <div style="display: flex; gap: 15px; justify-content: center; margin-top: 25px; flex-wrap: wrap;">
+        <a href="review.html" class="button">✍️ Write a Review →</a>
+        <a href="add-book.html" class="button" style="background:#4a453e;">📚 + Add a New Book</a>
+      </div>
+    </section>
+
+    <!-- Guest Notice (rendered dynamically if not logged in) -->
+    <div id="guestArchiveNotice"></div>
+
+    <!-- Stats Summary Row -->
+    <div style="padding: 0 8% 35px;">
+      <div class="admin-stats-grid" id="myArchiveStatsGrid"></div>
+    </div>
+
+    <!-- Tab Selector -->
+    <div class="my-archive-tabs" role="tablist">
+      <button type="button" class="my-archive-tab-btn active" id="tabMyReviewsBtn">
+        💬 My Reviews (<span id="myReviewsBadge">0</span>)
+      </button>
+      <button type="button" class="my-archive-tab-btn" id="tabMyBooksBtn">
+        📚 My Uploaded Books (<span id="myBooksBadge">0</span>)
+      </button>
+    </div>
+
+    <!-- Tab Panels Container -->
+    <div style="padding: 0 8% 90px; max-width: 1100px; margin: 0 auto;">
+      <!-- Panel 1: Reviews -->
+      <div id="myReviewsContainer">
+        <div style="text-align: center; padding: 60px 0; color: #82786b;">Loading your reviews…</div>
+      </div>
+
+      <!-- Panel 2: Uploaded Books -->
+      <div id="myBooksContainer" style="display: none;">
+        <div style="text-align: center; padding: 60px 0; color: #82786b;">Loading your uploaded books…</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-bottom">
+      <p>THE HIDDEN SHELF</p>
+      <span>A small archive of books worth finding.</span>
+    </div>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

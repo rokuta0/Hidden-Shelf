@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hidden Gems — The Hidden Shelf</title>
+  <meta name="description" content="Explore dynamically computed hidden gems — exceptional literature with rating >= 4.0 and 5 or fewer reviews.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header class="navbar">
+    <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="discover.html">Discover</a>
+      <a href="hidden-gems.html" class="active">Hidden Gems</a>
+      <a href="insights.html">Insights</a>
+      <a href="review.html">Write a Review</a>
+      <a href="my-reviews.html">My Reviews</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Section Heading -->
+    <section class="page-heading">
+      <p class="section-label">DYNAMIC ALGORITHM</p>
+      <h1>Hidden <em>Gems.</em></h1>
+      <p style="margin-bottom: 20px;">
+        These books meet our programmatic standard: an average reader rating of <strong>&ge; 4.0 ★</strong>, <strong>5 or fewer reviews</strong>, and <strong>at least 1 valid review</strong>.
+      </p>
+      <span class="badge-gem" id="gemsCountBadge" style="padding: 6px 14px; font-size: 11px;">Calculating Hidden Gems...</span>
+    </section>
+
+    <!-- Hidden Gems Grid Container -->
+    <div class="books-container" id="hiddenGemsGrid">
+      <!-- Filled dynamically via app.js -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>THE HIDDEN SHELF</p>
+    <span>A small archive of books worth finding.</span>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

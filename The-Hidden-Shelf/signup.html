@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up — The Hidden Shelf</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">THE HIDDEN SHELF</a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="discover.html">Discover</a>
+            <a href="review.html">Write a Review</a>
+            <a href="my-reviews.html">My Reviews</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-section">
+
+            <div class="form-heading">
+                <p class="section-label">JOIN THE COMMUNITY</p>
+                <h1>Create your <em>account.</em></h1>
+                <p>
+                    Join our quiet reading circle to save reviews, track books, and share your literary recommendations.
+                </p>
+            </div>
+
+            <!--
+                Phase 1: JS validates form fields (name, valid email, min 8 char password, matching passwords).
+                Phase 2: Sends HTTP POST request to SignupServlet (/signup) which hashes password, saves to PostgreSQL users table, creates session, and redirects to books.html.
+            -->
+            <form id="signupForm" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Your Name or Pseudonym</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Sylvia Plath">
+                    <small class="error" id="nameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="e.g. reader@hiddenshelf.lit">
+                    <small class="error" id="emailError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="At least 8 characters">
+                    <small class="error" id="passwordError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm">Confirm Password</label>
+                    <input type="password" id="confirm" name="confirm" placeholder="Re-enter your password">
+                    <small class="error" id="confirmError"></small>
+                </div>
+
+                <button type="submit" class="submit-button" style="width:100%;margin-top:10px;">Create Account →</button>
+                <p id="formMessage" class="success-message" style="text-align:center;margin-top:15px;"></p>
+
+                <p style="text-align:center;font-size:14px;color:var(--text-muted);margin-top:25px;">
+                    Already have an account? <a href="login.html" style="text-decoration:underline;color:var(--text-primary);">Log in here</a>
+                </p>
+
+            </form>
+
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>THE HIDDEN SHELF</p>
+            <span>A small archive of books worth finding.</span>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="signup-login.js"></script>
+</body>
+
+</html>
